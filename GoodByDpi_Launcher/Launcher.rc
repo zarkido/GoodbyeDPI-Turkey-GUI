@@ -1,0 +1,5 @@
+#include "resource.h"
+
+IDI_APP_ICON ICON "..\\GoodByDpi_App\\GoodByDpi_App\\Assets\\app.ico"
+IDR_PAYLOAD RCDATA "payload.bin"
+

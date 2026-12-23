@@ -1,0 +1,60 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Claude Code personal files
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Node
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Visual Studio and packaged outputs
+**/x64/
+**/Debug/
+**/Release/
+**/*.user
+**/*.suo
+**/*.pdb
+GoodByDpi.exe
+GoodByDpi_Launcher/payload.bin
+GoodByDpi_Launcher/GoodByDp.*/
+**/*.tlog
+**/*.obj
+**/*.iobj
+**/*.ipdb
+**/*.res
+**/*.recipe
+**/*.lastbuildstate
+**/*.FileListAbsolute.txt
+**/Generated Files/
